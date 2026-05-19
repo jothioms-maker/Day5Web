@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <!-- This helps the page look good on phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Digital Restaurant Board</title>
+
+  <!-- This connects our CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="board">
+    <h1>Today's Menu</h1>
+
+    <!-- Input area: user types food name and price -->
+    <div class="input-area">
+      <input type="text" id="itemInput" placeholder="Enter food item" />
+      <input id="quantityInput" type="text" placeholder="Serving/Quantity">
+      <input type="number" id="priceInput" placeholder="Price" />
+
+      <!-- Button to add the item -->
+      <button id="addBtn">Add Item</button>
+
+      <!-- Button to clear all items -->
+      <button id="clearBtn">Clear All</button>
+    </div>
+
+    <!-- JavaScript will place menu items inside this list -->
+    <ul id="menuList"></ul>
+  </div>
+
+  <!-- This connects our JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
